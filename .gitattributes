@@ -1,0 +1,7 @@
+# Preserve exact source bytes: experimental protocols verify SHA-256 hashes.
+* -text
+research/** -whitespace
+results/** -whitespace
+*.pdf binary
+*.docx binary
+*.pptx binary

@@ -1,0 +1,10 @@
+{
+  "model.py": "21f5070d73a39622c0431cf299eae842690ef03343288efc4a8ee487001ca174",
+  "relations.py": "bb9d16bb941881f8c3929768a3b7141dbbffd418be1c34a9c0b60fd2d65c5f59",
+  "base_interface.py": "88cda3187192e50fe60c08fb844ea3281330fc5dffd4fdd46270a43637eb8083",
+  "run.py": "67c5b9a0e3a912c52085f3e06f936f1800777b9eeed5bfd50673801bcbd393a3",
+  "protocol.json": "f3860bcc8ccb02cd9f02efa57039a74299d20c53e9b2a24ee818e636bd61585f",
+  "PLAN.txt": "c0743d2cf8c4eae9962c632052074685aaca9efe06ec2e2952a67c320a2889a7",
+  "cpu_contracts.json": "e8c56bba8e7a8d6d00fafabfe6f5b685ff20d2ad3140b3add53d8b31e94d2da1",
+  "full_path_contracts.json": "5d2d372b5aa71c311d019eb60bd3f06cd91f00ffb2fb5702468ac0612c67a935"
+}

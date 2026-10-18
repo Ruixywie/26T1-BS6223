@@ -1,0 +1,1565 @@
+{
+  "model": {
+    "backbone.encoders.0.basic_module.SingleConv1.groupnorm.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        1
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "0",
+        "device": "cuda:0",
+        "numel": 1
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.0.basic_module.SingleConv1.groupnorm.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        1
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "1",
+        "device": "cuda:0",
+        "numel": 1
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.0.basic_module.SingleConv1.conv.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        32,
+        1,
+        3,
+        3,
+        3
+      ],
+      "stride": [
+        27,
+        27,
+        9,
+        3,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "2",
+        "device": "cuda:0",
+        "numel": 864
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.0.basic_module.SingleConv2.groupnorm.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        32
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "3",
+        "device": "cuda:0",
+        "numel": 32
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.0.basic_module.SingleConv2.groupnorm.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        32
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "4",
+        "device": "cuda:0",
+        "numel": 32
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.0.basic_module.SingleConv2.conv.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        64,
+        32,
+        3,
+        3,
+        3
+      ],
+      "stride": [
+        864,
+        27,
+        9,
+        3,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "5",
+        "device": "cuda:0",
+        "numel": 55296
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.1.basic_module.SingleConv1.groupnorm.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        64
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "6",
+        "device": "cuda:0",
+        "numel": 64
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.1.basic_module.SingleConv1.groupnorm.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        64
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "7",
+        "device": "cuda:0",
+        "numel": 64
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.1.basic_module.SingleConv1.conv.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        64,
+        64,
+        3,
+        3,
+        3
+      ],
+      "stride": [
+        1728,
+        27,
+        9,
+        3,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "8",
+        "device": "cuda:0",
+        "numel": 110592
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.1.basic_module.SingleConv2.groupnorm.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        64
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "9",
+        "device": "cuda:0",
+        "numel": 64
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.1.basic_module.SingleConv2.groupnorm.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        64
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "10",
+        "device": "cuda:0",
+        "numel": 64
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.1.basic_module.SingleConv2.conv.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        128,
+        64,
+        3,
+        3,
+        3
+      ],
+      "stride": [
+        1728,
+        27,
+        9,
+        3,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "11",
+        "device": "cuda:0",
+        "numel": 221184
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.2.basic_module.SingleConv1.groupnorm.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        128
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "12",
+        "device": "cuda:0",
+        "numel": 128
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.2.basic_module.SingleConv1.groupnorm.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        128
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "13",
+        "device": "cuda:0",
+        "numel": 128
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.2.basic_module.SingleConv1.conv.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        128,
+        128,
+        3,
+        3,
+        3
+      ],
+      "stride": [
+        3456,
+        27,
+        9,
+        3,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "14",
+        "device": "cuda:0",
+        "numel": 442368
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.2.basic_module.SingleConv2.groupnorm.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        128
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "15",
+        "device": "cuda:0",
+        "numel": 128
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.2.basic_module.SingleConv2.groupnorm.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        128
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "16",
+        "device": "cuda:0",
+        "numel": 128
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.2.basic_module.SingleConv2.conv.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        256,
+        128,
+        3,
+        3,
+        3
+      ],
+      "stride": [
+        3456,
+        27,
+        9,
+        3,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "17",
+        "device": "cuda:0",
+        "numel": 884736
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.3.basic_module.SingleConv1.groupnorm.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        256
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "18",
+        "device": "cuda:0",
+        "numel": 256
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.3.basic_module.SingleConv1.groupnorm.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        256
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "19",
+        "device": "cuda:0",
+        "numel": 256
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.3.basic_module.SingleConv1.conv.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        256,
+        256,
+        3,
+        3,
+        3
+      ],
+      "stride": [
+        6912,
+        27,
+        9,
+        3,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "20",
+        "device": "cuda:0",
+        "numel": 1769472
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.3.basic_module.SingleConv2.groupnorm.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        256
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "21",
+        "device": "cuda:0",
+        "numel": 256
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.3.basic_module.SingleConv2.groupnorm.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        256
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "22",
+        "device": "cuda:0",
+        "numel": 256
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.3.basic_module.SingleConv2.conv.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        512,
+        256,
+        3,
+        3,
+        3
+      ],
+      "stride": [
+        6912,
+        27,
+        9,
+        3,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "23",
+        "device": "cuda:0",
+        "numel": 3538944
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.4.basic_module.SingleConv1.groupnorm.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        512
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "24",
+        "device": "cuda:0",
+        "numel": 512
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.4.basic_module.SingleConv1.groupnorm.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        512
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "25",
+        "device": "cuda:0",
+        "numel": 512
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.4.basic_module.SingleConv1.conv.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        512,
+        512,
+        3,
+        3,
+        3
+      ],
+      "stride": [
+        13824,
+        27,
+        9,
+        3,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "26",
+        "device": "cuda:0",
+        "numel": 7077888
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.4.basic_module.SingleConv2.groupnorm.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        512
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "27",
+        "device": "cuda:0",
+        "numel": 512
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.4.basic_module.SingleConv2.groupnorm.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        512
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "28",
+        "device": "cuda:0",
+        "numel": 512
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.4.basic_module.SingleConv2.conv.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        1024,
+        512,
+        3,
+        3,
+        3
+      ],
+      "stride": [
+        13824,
+        27,
+        9,
+        3,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "29",
+        "device": "cuda:0",
+        "numel": 14155776
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.5.basic_module.SingleConv1.groupnorm.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        1024
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "30",
+        "device": "cuda:0",
+        "numel": 1024
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.5.basic_module.SingleConv1.groupnorm.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        1024
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "31",
+        "device": "cuda:0",
+        "numel": 1024
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.5.basic_module.SingleConv1.conv.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        1024,
+        1024,
+        3,
+        3,
+        3
+      ],
+      "stride": [
+        27648,
+        27,
+        9,
+        3,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "32",
+        "device": "cuda:0",
+        "numel": 28311552
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.5.basic_module.SingleConv2.groupnorm.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        1024
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "33",
+        "device": "cuda:0",
+        "numel": 1024
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.5.basic_module.SingleConv2.groupnorm.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        1024
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "34",
+        "device": "cuda:0",
+        "numel": 1024
+      },
+      "requires_grad": false
+    },
+    "backbone.encoders.5.basic_module.SingleConv2.conv.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        2048,
+        1024,
+        3,
+        3,
+        3
+      ],
+      "stride": [
+        27648,
+        27,
+        9,
+        3,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "35",
+        "device": "cuda:0",
+        "numel": 56623104
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.0.basic_module.SingleConv1.groupnorm.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        3072
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "36",
+        "device": "cuda:0",
+        "numel": 3072
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.0.basic_module.SingleConv1.groupnorm.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        3072
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "37",
+        "device": "cuda:0",
+        "numel": 3072
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.0.basic_module.SingleConv1.conv.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        1024,
+        3072,
+        3,
+        3,
+        3
+      ],
+      "stride": [
+        82944,
+        27,
+        9,
+        3,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "38",
+        "device": "cuda:0",
+        "numel": 84934656
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.0.basic_module.SingleConv2.groupnorm.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        1024
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "39",
+        "device": "cuda:0",
+        "numel": 1024
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.0.basic_module.SingleConv2.groupnorm.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        1024
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "40",
+        "device": "cuda:0",
+        "numel": 1024
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.0.basic_module.SingleConv2.conv.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        1024,
+        1024,
+        3,
+        3,
+        3
+      ],
+      "stride": [
+        27648,
+        27,
+        9,
+        3,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "41",
+        "device": "cuda:0",
+        "numel": 28311552
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.1.basic_module.SingleConv1.groupnorm.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        1536
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "42",
+        "device": "cuda:0",
+        "numel": 1536
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.1.basic_module.SingleConv1.groupnorm.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        1536
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "43",
+        "device": "cuda:0",
+        "numel": 1536
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.1.basic_module.SingleConv1.conv.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        512,
+        1536,
+        3,
+        3,
+        3
+      ],
+      "stride": [
+        41472,
+        27,
+        9,
+        3,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "44",
+        "device": "cuda:0",
+        "numel": 21233664
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.1.basic_module.SingleConv2.groupnorm.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        512
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "45",
+        "device": "cuda:0",
+        "numel": 512
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.1.basic_module.SingleConv2.groupnorm.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        512
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "46",
+        "device": "cuda:0",
+        "numel": 512
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.1.basic_module.SingleConv2.conv.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        512,
+        512,
+        3,
+        3,
+        3
+      ],
+      "stride": [
+        13824,
+        27,
+        9,
+        3,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "47",
+        "device": "cuda:0",
+        "numel": 7077888
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.2.basic_module.SingleConv1.groupnorm.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        768
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "48",
+        "device": "cuda:0",
+        "numel": 768
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.2.basic_module.SingleConv1.groupnorm.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        768
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "49",
+        "device": "cuda:0",
+        "numel": 768
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.2.basic_module.SingleConv1.conv.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        256,
+        768,
+        3,
+        3,
+        3
+      ],
+      "stride": [
+        20736,
+        27,
+        9,
+        3,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "50",
+        "device": "cuda:0",
+        "numel": 5308416
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.2.basic_module.SingleConv2.groupnorm.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        256
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "51",
+        "device": "cuda:0",
+        "numel": 256
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.2.basic_module.SingleConv2.groupnorm.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        256
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "52",
+        "device": "cuda:0",
+        "numel": 256
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.2.basic_module.SingleConv2.conv.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        256,
+        256,
+        3,
+        3,
+        3
+      ],
+      "stride": [
+        6912,
+        27,
+        9,
+        3,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "53",
+        "device": "cuda:0",
+        "numel": 1769472
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.3.basic_module.SingleConv1.groupnorm.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        384
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "54",
+        "device": "cuda:0",
+        "numel": 384
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.3.basic_module.SingleConv1.groupnorm.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        384
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "55",
+        "device": "cuda:0",
+        "numel": 384
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.3.basic_module.SingleConv1.conv.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        128,
+        384,
+        3,
+        3,
+        3
+      ],
+      "stride": [
+        10368,
+        27,
+        9,
+        3,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "56",
+        "device": "cuda:0",
+        "numel": 1327104
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.3.basic_module.SingleConv2.groupnorm.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        128
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "57",
+        "device": "cuda:0",
+        "numel": 128
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.3.basic_module.SingleConv2.groupnorm.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        128
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "58",
+        "device": "cuda:0",
+        "numel": 128
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.3.basic_module.SingleConv2.conv.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        128,
+        128,
+        3,
+        3,
+        3
+      ],
+      "stride": [
+        3456,
+        27,
+        9,
+        3,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "59",
+        "device": "cuda:0",
+        "numel": 442368
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.4.basic_module.SingleConv1.groupnorm.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        192
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "60",
+        "device": "cuda:0",
+        "numel": 192
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.4.basic_module.SingleConv1.groupnorm.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        192
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "61",
+        "device": "cuda:0",
+        "numel": 192
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.4.basic_module.SingleConv1.conv.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        64,
+        192,
+        3,
+        3,
+        3
+      ],
+      "stride": [
+        5184,
+        27,
+        9,
+        3,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "62",
+        "device": "cuda:0",
+        "numel": 331776
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.4.basic_module.SingleConv2.groupnorm.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        64
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "63",
+        "device": "cuda:0",
+        "numel": 64
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.4.basic_module.SingleConv2.groupnorm.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        64
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "64",
+        "device": "cuda:0",
+        "numel": 64
+      },
+      "requires_grad": false
+    },
+    "backbone.decoders.4.basic_module.SingleConv2.conv.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        64,
+        64,
+        3,
+        3,
+        3
+      ],
+      "stride": [
+        1728,
+        27,
+        9,
+        3,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "65",
+        "device": "cuda:0",
+        "numel": 110592
+      },
+      "requires_grad": false
+    },
+    "head.final_conv_T1.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        1,
+        64,
+        1,
+        1,
+        1
+      ],
+      "stride": [
+        64,
+        1,
+        1,
+        1,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "66",
+        "device": "cuda:0",
+        "numel": 64
+      },
+      "requires_grad": false
+    },
+    "head.final_conv_T1.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        1
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "67",
+        "device": "cuda:0",
+        "numel": 1
+      },
+      "requires_grad": false
+    },
+    "head.final_conv_T2.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        1,
+        64,
+        1,
+        1,
+        1
+      ],
+      "stride": [
+        64,
+        1,
+        1,
+        1,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "68",
+        "device": "cuda:0",
+        "numel": 64
+      },
+      "requires_grad": false
+    },
+    "head.final_conv_T2.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        1
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "69",
+        "device": "cuda:0",
+        "numel": 1
+      },
+      "requires_grad": false
+    },
+    "head.final_conv_FLAIR.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        1,
+        64,
+        1,
+        1,
+        1
+      ],
+      "stride": [
+        64,
+        1,
+        1,
+        1,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "70",
+        "device": "cuda:0",
+        "numel": 64
+      },
+      "requires_grad": false
+    },
+    "head.final_conv_FLAIR.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        1
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "71",
+        "device": "cuda:0",
+        "numel": 1
+      },
+      "requires_grad": false
+    },
+    "head.final_conv_CT.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        1,
+        64,
+        1,
+        1,
+        1
+      ],
+      "stride": [
+        64,
+        1,
+        1,
+        1,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "72",
+        "device": "cuda:0",
+        "numel": 64
+      },
+      "requires_grad": false
+    },
+    "head.final_conv_CT.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        1
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "73",
+        "device": "cuda:0",
+        "numel": 1
+      },
+      "requires_grad": false
+    },
+    "head.final_conv_bias_field_log.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        1,
+        64,
+        1,
+        1,
+        1
+      ],
+      "stride": [
+        64,
+        1,
+        1,
+        1,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "74",
+        "device": "cuda:0",
+        "numel": 64
+      },
+      "requires_grad": false
+    },
+    "head.final_conv_bias_field_log.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        1
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "75",
+        "device": "cuda:0",
+        "numel": 1
+      },
+      "requires_grad": false
+    },
+    "head.final_conv_segmentation.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        56,
+        64,
+        1,
+        1,
+        1
+      ],
+      "stride": [
+        64,
+        1,
+        1,
+        1,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "76",
+        "device": "cuda:0",
+        "numel": 3584
+      },
+      "requires_grad": false
+    },
+    "head.final_conv_segmentation.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        56
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "77",
+        "device": "cuda:0",
+        "numel": 56
+      },
+      "requires_grad": false
+    },
+    "head.final_conv_distance.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        4,
+        64,
+        1,
+        1,
+        1
+      ],
+      "stride": [
+        64,
+        1,
+        1,
+        1,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "78",
+        "device": "cuda:0",
+        "numel": 256
+      },
+      "requires_grad": false
+    },
+    "head.final_conv_distance.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        4
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "79",
+        "device": "cuda:0",
+        "numel": 4
+      },
+      "requires_grad": false
+    },
+    "head.final_conv_registration.weight": {
+      "__tensor_metadata__": true,
+      "shape": [
+        3,
+        64,
+        1,
+        1,
+        1
+      ],
+      "stride": [
+        64,
+        1,
+        1,
+        1,
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "80",
+        "device": "cuda:0",
+        "numel": 192
+      },
+      "requires_grad": false
+    },
+    "head.final_conv_registration.bias": {
+      "__tensor_metadata__": true,
+      "shape": [
+        3
+      ],
+      "stride": [
+        1
+      ],
+      "storage_offset": 0,
+      "storage": {
+        "key": "81",
+        "device": "cuda:0",
+        "numel": 3
+      },
+      "requires_grad": false
+    }
+  },
+  "train_args": {
+    "in_channels": 1,
+    "f_maps": 64,
+    "num_levels": 6,
+    "layer_order": "gcl",
+    "num_groups": 8,
+    "unit_feat": true
+  },
+  "metadata_sha256": "86ca130cfefbabf63892dd308936962a11747ce6ea923ddaaf3c3e96002647db"
+}

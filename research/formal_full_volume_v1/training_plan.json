@@ -1,0 +1,117 @@
+{
+  "version": "formal-full-cohort-automatic-plan-v1",
+  "created_utc": "2026-10-04T18:07:59.672154+00:00",
+  "authorization": "User explicitly authorized feature completion, space cleanup, formal segmentation/synthesis/joint training and automatic early-stage decisions without stage-by-stage approval on2026-10-05 Asia/Hong_Kong",
+  "scope": "One seed101, three full-volume regimes; retain formation checkpoints; no further architecture expansion or extra seeds by default",
+  "data": {
+    "patients": {
+      "train": 425,
+      "discovery": 40,
+      "locked_retrospective": 35
+    },
+    "visit": "Previously frozen first eligible visit",
+    "cache": "full_cohort_cache_v1/cache on cloud",
+    "stats": "Exact425 training patients only; new cache index/stats hashes must be bound before first optimizer step",
+    "locked_policy": "Mechanical feature/integrity checking only; never use35 patients for training decisions or mechanism discovery"
+  },
+  "preconditions": [
+    "full500 feature index complete",
+    "independent_cache_audit.json status passed",
+    "source and VAE hashes match",
+    "GPU unoccupied",
+    "disk inventory and checkpoint capacity checked",
+    "runtime training protocol and code hashes frozen before updates"
+  ],
+  "model": {
+    "source": "existing mri_model.py and frozen adapted VAE",
+    "architecture_changes": false,
+    "full_volume": true,
+    "initial_weights": "pilot_full_volume_v1/initial.pt model state, identical for all three regimes",
+    "initial_sha256": "22f91b52fa1b625697566a672a07fbfa464ecef3d917677881572a5054d37f66",
+    "vae_sha256": "492a484e02768be75b27b9e16233696c966c442c0cb9888c1fcfe5b6bab954f4"
+  },
+  "queue": [
+    {
+      "name": "seg_only",
+      "seg_updates": 10000,
+      "gen_updates": 0
+    },
+    {
+      "name": "gen_only",
+      "seg_updates": 0,
+      "gen_updates": 10000
+    },
+    {
+      "name": "joint",
+      "seg_updates": 10000,
+      "gen_updates": 10000
+    }
+  ],
+  "optimization": {
+    "batch": 1,
+    "seed": 101,
+    "learning_rate_by_task": {
+      "seg": 0.001,
+      "gen": 0.0001
+    },
+    "lr_rationale": "Seg1e-3 based on fitting/identity diagnostics; gen1e-4 retains successful synthesis pilot setting. For joint, set step LR by current task; report this schedule explicitly. Not a common constant-LR comparison.",
+    "optimizer": "AdamW weight_decay0.01 clip_grad_norm1, original losses, BF16 DiT/FP32 optimizer",
+    "joint": "alternate seg then gen; one shared optimizer state as in pilot; identical per-task sample/noise sequences across regimes",
+    "augmentation": "none, preserve verified runtime",
+    "updates_are_fixed_budget_not_convergence_claim": true
+  },
+  "checkpoints": {
+    "retained_per_task_updates": [
+      0,
+      100,
+      500,
+      1000,
+      2000,
+      5000,
+      10000
+    ],
+    "joint_global_updates": [
+      0,
+      200,
+      1000,
+      2000,
+      4000,
+      10000,
+      20000
+    ],
+    "rolling_resume_every_global_updates": 250,
+    "must_save": [
+      "model",
+      "optimizer",
+      "global_step",
+      "per_task_steps",
+      "Python/NumPy/CPU/CUDA RNG states",
+      "exact per-task patient order/noise seed rule",
+      "protocol and code hashes",
+      "cache/index/statistics/initial/VAE hashes",
+      "training losses and gradient norms"
+    ],
+    "no_checkpoint_deletion": true,
+    "interpretation": "Common initialization plus identical per-task exposure anchors; joint has2x total optimizer steps, so do not claim compute-matched transfer gain"
+  },
+  "evaluation": {
+    "early_per_task_updates": [
+      500,
+      2000,
+      5000
+    ],
+    "fixed_training_diagnostics": "Use existing64-train manifest first8 IDs; do not select after scores",
+    "fixed_early_development": "Use already exposed8 discovery patients from previous pilot; no reselection",
+    "final": "All40 discovery patients; fixed10000-per-task checkpoint; patient-equal metrics and perclass/empty-FP/brain-lesion-boundary MAE;32-step target-free synthesis, matched noise seeds; preserve rawT2 and VAE reconstruction references",
+    "no_best_checkpoint_selection": true,
+    "no_separate64_patient_long_training": true
+  },
+  "early_decisions": {
+    "continue": "Finite loss/gradients, correct schedules and evidence of learning; low early development scores alone are not a stop criterion; keep fixed budget",
+    "warn": "Development all-background but training has foreground: record at2k and reassess5k; do not call fixed by train fit",
+    "pause_and_diagnose": "NaN/Inf, broken target isolation, corrupt hashes/labels, OOM, or at2k both fixed train and dev all-background; save checkpoint first; bounded engineering diagnosis; no silent hyperparameter retuning",
+    "repair": "Fix confirmed implementation/resource faults, preserving protocol where possible; at most one versioned protocol correction from development evidence if necessary, invalidate affected direct comparison and rerun matched arms consistently; do not endless sweep",
+    "failure": "Preserve negative results; if still blocked or budget invalidated materially, notify user with concrete issue instead of silently proceeding"
+  },
+  "completion": "After three fixed-budget runs and result/checkpoint audits, write report and pause heartbeat. Further seeds, tuning, locked-set confirmation and mechanism intervention require a separate next stage."
+}

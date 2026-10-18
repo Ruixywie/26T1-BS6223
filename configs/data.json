@@ -1,0 +1,40 @@
+{
+  "modalities": [
+    "T1",
+    "T1ce",
+    "T2"
+  ],
+  "synthesis_target": "FLAIR",
+  "labels": [
+    "background",
+    "ET",
+    "NETC",
+    "SNFH",
+    "RC"
+  ],
+  "image_shape": [
+    240,
+    240,
+    155
+  ],
+  "padded_shape": [
+    240,
+    240,
+    160
+  ],
+  "latent_shape_per_modality": [
+    8,
+    60,
+    60,
+    40
+  ],
+  "patients": 500,
+  "train": 425,
+  "development": 40,
+  "reserved_unscored": 35,
+  "cohorts": {
+    "MU-GliomaPost": 202,
+    "UCSF": 298
+  },
+  "latent_statistics_source_sha256": "e34034245d84f5068708cfef1922f00269297e374483054ce1adeaadaf13f2c3"
+}

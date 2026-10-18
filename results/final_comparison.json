@@ -1,0 +1,41 @@
+{
+  "development_patients": 40,
+  "means": {
+    "BrainFM v2": {
+      "positive_dice": 0.584333640098442,
+      "brain_mae": 0.11192368809133768,
+      "lesion_mae": 0.15938129741698503,
+      "boundary_mae": 0.13442169781774282,
+      "boundary_gradient_mae": 0.07781701482915157
+    },
+    "Original joint": {
+      "positive_dice": 0.5610677188030158,
+      "brain_mae": 0.12877067942172288,
+      "lesion_mae": 0.16067750714719295,
+      "boundary_mae": 0.1464633723720908,
+      "boundary_gradient_mae": 0.06814713808536957
+    },
+    "Within-task control": {
+      "positive_dice": 0.5801194015102215,
+      "brain_mae": 0.09473290611058474,
+      "lesion_mae": 0.134756229352206,
+      "boundary_mae": 0.11821376085281372,
+      "boundary_gradient_mae": 0.06625927835080508
+    },
+    "Feature exchange": {
+      "positive_dice": 0.5796456656193024,
+      "brain_mae": 0.09468343975022435,
+      "lesion_mae": 0.13433932019397615,
+      "boundary_mae": 0.11814398914575577,
+      "boundary_gradient_mae": 0.06615190235788512
+    },
+    "Relation exchange": {
+      "positive_dice": 0.5798691129758464,
+      "brain_mae": 0.0944780083373189,
+      "lesion_mae": 0.1340800174511969,
+      "boundary_mae": 0.11821243921294808,
+      "boundary_gradient_mae": 0.06618849060221596
+    }
+  },
+  "source_sha256": "4d5040d61fddfc979f2c091e59b727906af2708d90d606bfc564dc0add0dc2b6"
+}

@@ -1,0 +1,28 @@
+{
+  "local": {
+    "run.py": "d0ab9de2a36186e8edc86ed15c3c3f70c9e69ed7411a7836f17627cd392fa810",
+    "runtime_v2.py": "2955a46fd98dead82d795684e46a05497ccc794edd464836f2d600375bf3ea8e",
+    "protocol.json": "88c92a4bae10b0933b272acde0cf4c7993a12145c80aff09da4c76f5c03d9c30",
+    "COMPARISON_CONTRACT.txt": "48a16bbd5d06252b96a9a9bfb2300e7b83d567e46e4adadc917b516d2ba6efa9",
+    "cpu_contracts_local.json": "c2b0d86d9ce374edd3a8d9a5ac939d015532361203a8bc25d28c770281b53bae"
+  },
+  "dependencies": {
+    "cpu_check_result.json": "5c4f4c72c8fc29f2129f618daa802d2844e61eed1cfbb35cb1658f72e8263bde",
+    "data.py": "5bf6295fee610e4670dd0761e34481a002156373ef36dda2a3ea181a28c55dbf",
+    "input_isolation_check.json": "c2fcc157cf377be3f9af6b77ef074bd20f53adf92344898a599f2744cd6205a8",
+    "metrics.py": "6e91b070bdd93950f3af795991f9f67d08d9afe73c7878c26e5e9fa35172f940",
+    "model.py": "6194cdd7217448780e8ed003c6a582cf6c1aa456c0191a84035eadb3f73bcdf3",
+    "runtime.py": "81858106b85abd1a240ce03d508ec60163604a03f6c81bedeb136282224c8544",
+    "vendor/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "vendor/Trainer/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vendor/Trainer/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vendor/Trainer/models/head.py": "7d49e1555c2a805cb083011da681d29f22ed67d5c81e97409dd1d6f0b674f84f",
+    "vendor/Trainer/models/joiner.py": "9cfc35714e57219647cbf559b0e457c96a2f0cdd07a7942ee9f5c790a7cbf20a",
+    "vendor/Trainer/models/unet3d/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vendor/Trainer/models/unet3d/buildingblocks.py": "da878414b69e9461afdc6a3abc50fa0e9f990b00171a9add9d315a31b3c5d2cd",
+    "vendor/Trainer/models/unet3d/model.py": "465b65239dd7425a693786d2aeb4d66e70ee0ece0b717753b2f21bc115bb9f6c",
+    "vendor/Trainer/models/unet3d/utils.py": "086c4d798ac0b6b7d269f5cb004df8379de587eab0062913c225d49d24ab08ff",
+    "vendor/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "weight_structure.json": "d2b14516a2d2ec1ff304b561c7fb6e5d210667c3f7b86a4d2c82ebf9f6a27f69"
+  }
+}

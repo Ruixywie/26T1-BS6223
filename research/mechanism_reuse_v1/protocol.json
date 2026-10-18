@@ -1,0 +1,252 @@
+{
+  "version": "frozen-encoder-reuse-v1",
+  "status": "freeze_before_readout_training",
+  "seed": 930101,
+  "steps_per_arm": 2000,
+  "anchors": [
+    0,
+    100,
+    500,
+    1000,
+    2000
+  ],
+  "latest_every": 250,
+  "source_order": [
+    "random",
+    "seg",
+    "gen",
+    "joint"
+  ],
+  "task_order": [
+    "seg",
+    "gen"
+  ],
+  "sources": {
+    "random": {
+      "id": "random",
+      "path": "spatial_encoder_v1/spatial_encoder/checkpoint_0.pt",
+      "sha256": "382db6ecd2ff15737262bb15570fdab134e0c2af326074d44f22d67879f25058",
+      "kind": "encoder_reference"
+    },
+    "seg": {
+      "id": "seg",
+      "path": "spatial_encoder_v1/spatial_encoder/checkpoint_10000.pt",
+      "sha256": "0638aeb58bc240d635fd7810fb627b6247e4fc91e819c94315b1c7dfdcc7fb63",
+      "kind": "encoder_reference"
+    },
+    "gen": {
+      "id": "gen",
+      "path": "residual_validation_v1/deterministic/checkpoint_2000.pt",
+      "sha256": "7024cbe9a0ed1e69f4c1e929fa6bd761e8e0f475afa413042c75f9de1f8e8030",
+      "kind": "encoder_reference"
+    },
+    "joint": {
+      "id": "joint_20000",
+      "path": "joint_working_v1/checkpoint_20000.pt",
+      "sha256": "42455b4a1d5cc184d5f97526259154646a14c8a860930b74e09ad73e631bf78b",
+      "kind": "joint",
+      "global_step": 20000,
+      "task_updates": 10000
+    }
+  },
+  "dependencies": {
+    "spatial_encoder_v1/spatial_model.py": "9b249ed5a06ee9569013d669c1837ccc381debccaa241c37b50361b8f66be3e1",
+    "spatial_encoder_v1/protocol.json": "1fe5339578ea565c3b6cbd30619ea1a74e72e01a4e0e02b861a0483c1949907a",
+    "readout_path_v1/readout_model.py": "351707de069fbf281a60b03c63b7d221da2bde3948de4e9467eaa2aa7ad5ccd3",
+    "attention_architecture_v1/model.py": "c00968796f7865294579ac1f358ccf23e0cf87978eecdaec3d7289c8a28819ba",
+    "formal_full_volume_v1/protocol.json": "15cda6bcb0ee4ef9e0c8017572ac9629210dfd720fe9cf8eaad55d6d933772c5",
+    "spatial_encoder_v1/spatial_encoder/checkpoint_0.pt": "382db6ecd2ff15737262bb15570fdab134e0c2af326074d44f22d67879f25058",
+    "spatial_encoder_v1/spatial_encoder/checkpoint_10000.pt": "0638aeb58bc240d635fd7810fb627b6247e4fc91e819c94315b1c7dfdcc7fb63",
+    "spatial_synthesis_v1/replay_cpu_loss_diagnosis.json": "5db58a349c30fbe5576f0128d05b4587038c2030975abb6a4fbead0aab6830c9",
+    "spatial_synthesis_v1/unified_model.py": "58449e49ba7ca5023de530e475bb8ce56f8cd72cf943c69501228b024b88859f",
+    "spatial_synthesis_v1r2/unified_model.py": "58449e49ba7ca5023de530e475bb8ce56f8cd72cf943c69501228b024b88859f",
+    "spatial_synthesis_v1r2/step_quality_audit.py": "2cddaeb93ce4fb91c7c2a2663151087de7af73ea2721029767cf090ffbee6f7a",
+    "spatial_synthesis_v1r2/protocol.json": "4a5db64f7e16397773c8f43dee167593fca53e19698774e305f1ed0e2a470bc7",
+    "observation_decoder_v1r1/observation_model.py": "85ceb6ee48b520d9f0781d44568339cf24e6da15e4eb8fd2f7cfe6d688f0446b",
+    "residual_validation_v1/residual_model.py": "cf3db605b12eab23d67d1abb186e34bd432cb1904f9f2c6685ff4245086a9e58",
+    "spatial_encoder_v1/diagnostics.py": "452d881f5cf41f741ee39ea43721f74728005e18b1f0b0bb0ad4675e43cffa0f",
+    "formal_full_volume_v1/runner.py": "c6e1d2c8eef0f95a7a4fbb9d5fc5e5ee8b538455ff946494a5b4d2dc02f5e2ba",
+    "joint_working_v1/joint_model.py": "73f7e7ae295ec13402929ff5f4d15b5063f87b0875120d5af91490979edf0f0e",
+    "joint_working_v1/protocol.json": "6a489e0f1e9b8e48a5730adff83bbd636b93aeebd94504727990704b447af70a",
+    "mechanism_formation_v1/run.py": "91127eb95baf07b1915fd3372245d36d5f4b54f454fe5fe5fe37af8ed87e9736",
+    "mechanism_intervention_v1/run.py": "8137ad0de7c58ea2462c4baebe97d47d0bf7c240c504a6fff9d122f94e844004",
+    "mechanism_intervention_v1/protocol.json": "ec188715ee9d1c99a5d4f4895d8f815968e5bf35444ace552dfa6bfec45a90d3",
+    "observation_decoder_v1r1/protocol.json": "b6ba0ada04e4c0cea4fb960816f675771687d5e8fcf6adeabe404679cf7ad95b",
+    "residual_validation_v1/protocol.json": "30f17bc2c94c5b30139f97d5908f004d1373cad94801e263f594a6e8c6fb4b10",
+    "mechanism_intervention_v1/perturb.py": "138b43de4bb3a5abcfdcda5f5a16a4b5424673642032a9d33a071caa5f4e433a"
+  },
+  "data": {
+    "train": 425,
+    "exposed_dev": 40,
+    "locked_no_scoring": 35,
+    "observed": [
+      "T1",
+      "T1ce",
+      "T2"
+    ],
+    "target": "FLAIR",
+    "cache_index_sha256": "fb06cff14ce774a8d32635be47f517f4f0248fe1bbd0536d0db56fa33736dcb9",
+    "stats_sha256": "e34034245d84f5068708cfef1922f00269297e374483054ce1adeaadaf13f2c3",
+    "vae_sha256": "492a484e02768be75b27b9e16233696c966c442c0cb9888c1fcfe5b6bab954f4",
+    "train_order": "original per-task schedule.patient_order[:2000], identical within target task across sources",
+    "augmentation": "none",
+    "known_latents": "3x8x60x60x40;FLAIRexcludedfromE",
+    "statistics": "425train only"
+  },
+  "readout_init_seed": {
+    "seg": 930101,
+    "gen": 930102
+  },
+  "lr": {
+    "seg": 0.001,
+    "gen": 0.0001
+  },
+  "weight_decay": 0.01,
+  "clip": 1.0,
+  "optimizer": "AdamW, independent empty state for each arm",
+  "augmentation": "none",
+  "feature_standardization": "none beyond common train425 VAE latent statistics",
+  "patient_order": "formal_full_volume_v1/protocol.json schedule.patient_order[task][:2000], identical within target task across sources",
+  "early_train": [
+    "MU_PatientID_0031",
+    "UCSF_100058"
+  ],
+  "early_dev": [
+    "MU_PatientID_0010",
+    "UCSF_100038"
+  ],
+  "final_dev": [
+    "MU_PatientID_0010",
+    "MU_PatientID_0014",
+    "MU_PatientID_0059",
+    "MU_PatientID_0094",
+    "MU_PatientID_0105",
+    "MU_PatientID_0109",
+    "MU_PatientID_0113",
+    "MU_PatientID_0133",
+    "MU_PatientID_0139",
+    "MU_PatientID_0143",
+    "MU_PatientID_0155",
+    "MU_PatientID_0165",
+    "MU_PatientID_0212",
+    "MU_PatientID_0242",
+    "MU_PatientID_0265",
+    "MU_PatientID_0274",
+    "UCSF_100016",
+    "UCSF_100022",
+    "UCSF_100038",
+    "UCSF_100041",
+    "UCSF_100063",
+    "UCSF_100084",
+    "UCSF_100093",
+    "UCSF_100098",
+    "UCSF_100099",
+    "UCSF_100111",
+    "UCSF_100113",
+    "UCSF_100130",
+    "UCSF_100134",
+    "UCSF_100167",
+    "UCSF_100170",
+    "UCSF_100210",
+    "UCSF_100212",
+    "UCSF_100228",
+    "UCSF_100233",
+    "UCSF_100254",
+    "UCSF_100269",
+    "UCSF_100282",
+    "UCSF_100286",
+    "UCSF_100288"
+  ],
+  "probe_dev": [
+    "MU_PatientID_0010",
+    "MU_PatientID_0014",
+    "MU_PatientID_0094",
+    "MU_PatientID_0265",
+    "MU_PatientID_0274",
+    "UCSF_100038",
+    "UCSF_100093",
+    "UCSF_100099",
+    "UCSF_100130",
+    "UCSF_100167",
+    "UCSF_100170",
+    "UCSF_100233"
+  ],
+  "visual_patients": [
+    "MU_PatientID_0010",
+    "UCSF_100038"
+  ],
+  "readouts": {
+    "seg": "All five original SpatialModel decoder components, freshly randomly initialized; encoder excluded",
+    "gen": "Fresh SpatialLatentDecoder; no generation core/condition/residual carried over"
+  },
+  "losses": {
+    "seg": "existing full_seg_loss: original full-volume segmentation loss unchanged",
+    "gen": "MSE to normalized FLAIR VAE latent; image metrics via frozen VAE decode"
+  },
+  "budget_seconds": 14400,
+  "internal_stop_seconds": 14100,
+  "projection_margin": 1.2,
+  "evaluation_reserve_seconds": 2400,
+  "disk_min_gib": 12,
+  "ram_min_gib": 16,
+  "probe": {
+    "site": "fine",
+    "region": "lesion",
+    "dose": 0.75,
+    "kinds": [
+      "permutation",
+      "noise"
+    ],
+    "seed": "same patient seed_for(patient,fine,lesion) as prior experiments",
+    "controls": [
+      "clean",
+      "unhooked/unchanged feature replay"
+    ],
+    "patients": 12,
+    "configurations_upper_bound": 384,
+    "previous_intervention_configurations": 1104,
+    "cumulative_with_probe": 1488,
+    "features": "only selected fine output altered; middle/coarse remain clean",
+    "normalization": "per-channel L2 matching within each encoder, not across encoders"
+  },
+  "primary_comparisons": [
+    "E_gen -> fresh segmentation vs E_random -> fresh segmentation",
+    "E_seg -> fresh synthesis vs E_random -> fresh synthesis"
+  ],
+  "supporting_comparisons": [
+    "same-task encoder reference",
+    "joint encoder reference, both tasks already supervised",
+    "clean transfer gain vs gain under fine permutation and matched noise on fixed12"
+  ],
+  "evaluation": "0/100/500/1000 on fixed2train+2dev; 2000 on all40 exposed dev. Patient-equal positive Dice and lesion/boundary MAE; per-class, empty FP, brain/normal error, VAE and rawT2 references retained.",
+  "limits": [
+    "supervised readout learning, not zero-shot",
+    "Random E still uses common trained VAE; not raw/no-knowledge baseline",
+    "Different encoder pretraining histories; not compute-matched joint benefit",
+    "Heads identical only within task; cannot compare raw loss across tasks",
+    "Finite2000-step results depend on optimizer and feature scale",
+    "Single source/reader seed; all40 dev previously exposed",
+    "No locked35 access",
+    "Training patient exposure differs between source and dev but readout may have seen same training425 as source; cross-task not cross-cohort transfer",
+    "Candidate probes offline lesion labels, OOD risk; no semantic channel sharing proof"
+  ],
+  "source_audit": {
+    "gen_matches_original": {
+      "path": "spatial_synthesis_v1r2/checkpoint_10000.pt",
+      "sha256": "f348fb66b6fa3a14873e29ae6d9a714722b0713f69d09d47ccc79ae4ce9fe5c1"
+    },
+    "joint0_matches_gen": {
+      "id": "joint_0",
+      "path": "joint_working_v1/checkpoint_0.pt",
+      "sha256": "f01c40b7ea60eaeccafe23bc672b8b2d1a93c52479f9585154b0fd8799392f00",
+      "kind": "joint",
+      "global_step": 0,
+      "task_updates": 0
+    }
+  },
+  "resume": "Verified atomically saved latest/anchor only, head+optimizer+RNG+order+source digest; stop on engineering error; failed in-flight state not resumable",
+  "stop": "nonfinite, hashes, encoder gradient/change, mismatch in task initialization/order, OOM or time budget; never restart because dev score low",
+  "automatic_heartbeat_enabled": false,
+  "locked_access": false,
+  "next": "Collect matrix and probe effects; no extra seeds, architecture changes, locked cohort or budget extension automatically"
+}

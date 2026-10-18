@@ -1,0 +1,13 @@
+{
+  "source_sha256": "85ec0986beb902b93beb5e27ea5c39429e8ae02c3bde8ca581bef0cac83014bc",
+  "adapted_sha256": "492a484e02768be75b27b9e16233696c966c442c0cb9888c1fcfe5b6bab954f4",
+  "updates": 128,
+  "train_patients": 64,
+  "sequence_exposures": {
+    "T1": 128,
+    "T1ce": 128,
+    "T2": 128,
+    "FLAIR": 128
+  },
+  "seed": 41004
+}

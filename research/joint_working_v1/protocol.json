@@ -1,0 +1,140 @@
+{
+  "version": "joint-working-v1",
+  "steps_per_task": 10000,
+  "total_updates": 20000,
+  "seed": 101,
+  "lr": 0.0001,
+  "weight_decay": 0.01,
+  "clip": 1.0,
+  "initialization": "warm gen encoder + warm gen heads + trained segmentation decoder; NOT matched-from-scratch comparison",
+  "source_checkpoints": {
+    "residual_validation_v1/deterministic/checkpoint_2000.pt": "7024cbe9a0ed1e69f4c1e929fa6bd761e8e0f475afa413042c75f9de1f8e8030",
+    "spatial_encoder_v1/spatial_encoder/checkpoint_10000.pt": "0638aeb58bc240d635fd7810fb627b6247e4fc91e819c94315b1c7dfdcc7fb63"
+  },
+  "anchors": [
+    0,
+    100,
+    500,
+    1000,
+    2000,
+    5000,
+    10000
+  ],
+  "eval_anchors": [
+    0,
+    500,
+    2000,
+    5000,
+    10000
+  ],
+  "gradient_pair_anchors": [
+    0,
+    1000,
+    10000
+  ],
+  "early_train": [
+    "MU_PatientID_0047",
+    "MU_PatientID_0264",
+    "MU_PatientID_0069",
+    "MU_PatientID_0033"
+  ],
+  "early_dev": [
+    "MU_PatientID_0014",
+    "MU_PatientID_0094",
+    "UCSF_100041",
+    "UCSF_100099"
+  ],
+  "final_dev": [
+    "MU_PatientID_0010",
+    "MU_PatientID_0014",
+    "MU_PatientID_0059",
+    "MU_PatientID_0094",
+    "MU_PatientID_0105",
+    "MU_PatientID_0109",
+    "MU_PatientID_0113",
+    "MU_PatientID_0133",
+    "MU_PatientID_0139",
+    "MU_PatientID_0143",
+    "MU_PatientID_0155",
+    "MU_PatientID_0165",
+    "MU_PatientID_0212",
+    "MU_PatientID_0242",
+    "MU_PatientID_0265",
+    "MU_PatientID_0274",
+    "UCSF_100016",
+    "UCSF_100022",
+    "UCSF_100038",
+    "UCSF_100041",
+    "UCSF_100063",
+    "UCSF_100084",
+    "UCSF_100093",
+    "UCSF_100098",
+    "UCSF_100099",
+    "UCSF_100111",
+    "UCSF_100113",
+    "UCSF_100130",
+    "UCSF_100134",
+    "UCSF_100167",
+    "UCSF_100170",
+    "UCSF_100210",
+    "UCSF_100212",
+    "UCSF_100228",
+    "UCSF_100233",
+    "UCSF_100254",
+    "UCSF_100269",
+    "UCSF_100282",
+    "UCSF_100286",
+    "UCSF_100288"
+  ],
+  "trace_patients": [
+    "MU_PatientID_0003",
+    "UCSF_100001",
+    "MU_PatientID_0010",
+    "UCSF_100016"
+  ],
+  "data": {
+    "train": 425,
+    "exposed_dev": 40,
+    "locked_no_scoring": 35,
+    "observed": [
+      "T1",
+      "T1ce",
+      "T2"
+    ],
+    "target": "FLAIR",
+    "cache_index_sha256": "fb06cff14ce774a8d32635be47f517f4f0248fe1bbd0536d0db56fa33736dcb9",
+    "stats_sha256": "e34034245d84f5068708cfef1922f00269297e374483054ce1adeaadaf13f2c3",
+    "vae_sha256": "492a484e02768be75b27b9e16233696c966c442c0cb9888c1fcfe5b6bab954f4",
+    "train_order": "original per-task schedule.patient_order[:10000]",
+    "augmentation": "none",
+    "known_latents": "3x8x60x60x40;FLAIRexcludedfromE",
+    "statistics": "425train only"
+  },
+  "dependency_hashes": {
+    "spatial_encoder_v1/spatial_model.py": "9b249ed5a06ee9569013d669c1837ccc381debccaa241c37b50361b8f66be3e1",
+    "spatial_encoder_v1/protocol.json": "1fe5339578ea565c3b6cbd30619ea1a74e72e01a4e0e02b861a0483c1949907a",
+    "readout_path_v1/readout_model.py": "351707de069fbf281a60b03c63b7d221da2bde3948de4e9467eaa2aa7ad5ccd3",
+    "attention_architecture_v1/model.py": "c00968796f7865294579ac1f358ccf23e0cf87978eecdaec3d7289c8a28819ba",
+    "formal_full_volume_v1/protocol.json": "15cda6bcb0ee4ef9e0c8017572ac9629210dfd720fe9cf8eaad55d6d933772c5",
+    "spatial_encoder_v1/spatial_encoder/checkpoint_0.pt": "382db6ecd2ff15737262bb15570fdab134e0c2af326074d44f22d67879f25058",
+    "spatial_encoder_v1/spatial_encoder/checkpoint_10000.pt": "0638aeb58bc240d635fd7810fb627b6247e4fc91e819c94315b1c7dfdcc7fb63",
+    "spatial_synthesis_v1/replay_cpu_loss_diagnosis.json": "5db58a349c30fbe5576f0128d05b4587038c2030975abb6a4fbead0aab6830c9",
+    "spatial_synthesis_v1/unified_model.py": "58449e49ba7ca5023de530e475bb8ce56f8cd72cf943c69501228b024b88859f",
+    "spatial_synthesis_v1r2/unified_model.py": "58449e49ba7ca5023de530e475bb8ce56f8cd72cf943c69501228b024b88859f",
+    "spatial_synthesis_v1r2/step_quality_audit.py": "2cddaeb93ce4fb91c7c2a2663151087de7af73ea2721029767cf090ffbee6f7a",
+    "spatial_synthesis_v1r2/protocol.json": "4a5db64f7e16397773c8f43dee167593fca53e19698774e305f1ed0e2a470bc7",
+    "observation_decoder_v1r1/observation_model.py": "85ceb6ee48b520d9f0781d44568339cf24e6da15e4eb8fd2f7cfe6d688f0446b",
+    "residual_validation_v1/residual_model.py": "cf3db605b12eab23d67d1abb186e34bd432cb1904f9f2c6685ff4245086a9e58",
+    "spatial_encoder_v1/diagnostics.py": "452d881f5cf41f741ee39ea43721f74728005e18b1f0b0bb0ad4675e43cffa0f",
+    "formal_full_volume_v1/runner.py": "c6e1d2c8eef0f95a7a4fbb9d5fc5e5ee8b538455ff946494a5b4d2dc02f5e2ba"
+  },
+  "automatic_followup": false,
+  "timeout_seconds": 14400,
+  "gate": {
+    "positive_dice_min": 0.54,
+    "lesion_mae_max": 0.193,
+    "boundary_mae_max": 0.174,
+    "gradient_cosine_min": 0.514
+  },
+  "plan_sha256": "525638556d78368c66a969704790932ea20b39e32ac604c527d7601d00321035"
+}

@@ -1,0 +1,1026 @@
+[
+  {
+    "a": "fine_lesion_mixed_0.75",
+    "b": "fine_lesion_correlated_0.75",
+    "metric": "seg.positive_dice",
+    "n": 12,
+    "mean": -0.18741543718700862,
+    "median": -0.18539302035154415,
+    "ci95": [
+      -0.2523095982059146,
+      -0.12573539911188206
+    ],
+    "positive_count": 0,
+    "negative_count": 12,
+    "patients": [
+      {
+        "patient": "MU_PatientID_0010",
+        "difference": -0.31772685554661406
+      },
+      {
+        "patient": "MU_PatientID_0014",
+        "difference": -0.04502882290624838
+      },
+      {
+        "patient": "MU_PatientID_0094",
+        "difference": -0.06829991121153894
+      },
+      {
+        "patient": "MU_PatientID_0265",
+        "difference": -0.13170385155458125
+      },
+      {
+        "patient": "MU_PatientID_0274",
+        "difference": -0.2794277236745389
+      },
+      {
+        "patient": "UCSF_100038",
+        "difference": -0.2641034984429888
+      },
+      {
+        "patient": "UCSF_100093",
+        "difference": -0.23081270423300246
+      },
+      {
+        "patient": "UCSF_100099",
+        "difference": -0.11083724345905543
+      },
+      {
+        "patient": "UCSF_100130",
+        "difference": -0.006063662741321529
+      },
+      {
+        "patient": "UCSF_100167",
+        "difference": -0.3213200199174169
+      },
+      {
+        "patient": "UCSF_100170",
+        "difference": -0.333687616086711
+      },
+      {
+        "patient": "UCSF_100233",
+        "difference": -0.1399733364700858
+      }
+    ]
+  },
+  {
+    "a": "fine_lesion_mixed_0.75",
+    "b": "fine_lesion_correlated_0.75",
+    "metric": "gen.vs_raw.lesion_mae",
+    "n": 12,
+    "mean": 0.0013044426838556926,
+    "median": 0.0042273253202438354,
+    "ci95": [
+      -0.017388754493246474,
+      0.018401716835796816
+    ],
+    "positive_count": 7,
+    "negative_count": 5,
+    "patients": [
+      {
+        "patient": "MU_PatientID_0010",
+        "difference": 0.01083742082118988
+      },
+      {
+        "patient": "MU_PatientID_0014",
+        "difference": 0.00811871886253357
+      },
+      {
+        "patient": "MU_PatientID_0094",
+        "difference": -0.031993567943573
+      },
+      {
+        "patient": "MU_PatientID_0265",
+        "difference": -0.007094845175743103
+      },
+      {
+        "patient": "MU_PatientID_0274",
+        "difference": -0.06716804206371307
+      },
+      {
+        "patient": "UCSF_100038",
+        "difference": -0.007433637976646423
+      },
+      {
+        "patient": "UCSF_100093",
+        "difference": 0.00033593177795410156
+      },
+      {
+        "patient": "UCSF_100099",
+        "difference": -0.03597116470336914
+      },
+      {
+        "patient": "UCSF_100130",
+        "difference": 0.025927037000656128
+      },
+      {
+        "patient": "UCSF_100167",
+        "difference": 0.045887261629104614
+      },
+      {
+        "patient": "UCSF_100170",
+        "difference": 0.03307235240936279
+      },
+      {
+        "patient": "UCSF_100233",
+        "difference": 0.04113584756851196
+      }
+    ]
+  },
+  {
+    "a": "fine_lesion_mixed_0.75",
+    "b": "fine_lesion_correlated_0.75",
+    "metric": "gen.vs_raw.boundary_mae",
+    "n": 12,
+    "mean": 0.010682341332236925,
+    "median": 0.011726178228855133,
+    "ci95": [
+      -0.013246621238067746,
+      0.03403997256730993
+    ],
+    "positive_count": 9,
+    "negative_count": 3,
+    "patients": [
+      {
+        "patient": "MU_PatientID_0010",
+        "difference": 0.039303407073020935
+      },
+      {
+        "patient": "MU_PatientID_0014",
+        "difference": 0.0718454122543335
+      },
+      {
+        "patient": "MU_PatientID_0094",
+        "difference": -0.023346610367298126
+      },
+      {
+        "patient": "MU_PatientID_0265",
+        "difference": 0.0208987295627594
+      },
+      {
+        "patient": "MU_PatientID_0274",
+        "difference": -0.051816657185554504
+      },
+      {
+        "patient": "UCSF_100038",
+        "difference": 0.019655629992485046
+      },
+      {
+        "patient": "UCSF_100093",
+        "difference": 0.0792282223701477
+      },
+      {
+        "patient": "UCSF_100099",
+        "difference": -0.06321567296981812
+      },
+      {
+        "patient": "UCSF_100130",
+        "difference": 0.0037967264652252197
+      },
+      {
+        "patient": "UCSF_100167",
+        "difference": 0.02760891616344452
+      },
+      {
+        "patient": "UCSF_100170",
+        "difference": 0.0005532801151275635
+      },
+      {
+        "patient": "UCSF_100233",
+        "difference": 0.0036767125129699707
+      }
+    ]
+  },
+  {
+    "a": "fine_lesion_mixed_0.75",
+    "b": "fine_lesion_correlated_0.75",
+    "metric": "gen.regions.boundary.gradient_magnitude_mae",
+    "n": 12,
+    "mean": 0.008503511237601439,
+    "median": 0.008234024047851562,
+    "ci95": [
+      0.00566274777520448,
+      0.01146552301943302
+    ],
+    "positive_count": 12,
+    "negative_count": 0,
+    "patients": [
+      {
+        "patient": "MU_PatientID_0010",
+        "difference": 0.004087522625923157
+      },
+      {
+        "patient": "MU_PatientID_0014",
+        "difference": 0.004786700010299683
+      },
+      {
+        "patient": "MU_PatientID_0094",
+        "difference": 0.0017611794173717499
+      },
+      {
+        "patient": "MU_PatientID_0265",
+        "difference": 0.0010249465703964233
+      },
+      {
+        "patient": "MU_PatientID_0274",
+        "difference": 0.011786609888076782
+      },
+      {
+        "patient": "UCSF_100038",
+        "difference": 0.01189512014389038
+      },
+      {
+        "patient": "UCSF_100093",
+        "difference": 0.005492895841598511
+      },
+      {
+        "patient": "UCSF_100099",
+        "difference": 0.015905871987342834
+      },
+      {
+        "patient": "UCSF_100130",
+        "difference": 0.00687021017074585
+      },
+      {
+        "patient": "UCSF_100167",
+        "difference": 0.016556859016418457
+      },
+      {
+        "patient": "UCSF_100170",
+        "difference": 0.009597837924957275
+      },
+      {
+        "patient": "UCSF_100233",
+        "difference": 0.012276381254196167
+      }
+    ]
+  },
+  {
+    "a": "fine_lesion_mixed_0.75",
+    "b": "fine_lesion_iid_0.75",
+    "metric": "seg.positive_dice",
+    "n": 12,
+    "mean": -0.2320534781400613,
+    "median": -0.2521769691475474,
+    "ci95": [
+      -0.2941175993614396,
+      -0.1688571736089732
+    ],
+    "positive_count": 0,
+    "negative_count": 12,
+    "patients": [
+      {
+        "patient": "MU_PatientID_0010",
+        "difference": -0.35118449088296766
+      },
+      {
+        "patient": "MU_PatientID_0014",
+        "difference": -0.008634031978545675
+      },
+      {
+        "patient": "MU_PatientID_0094",
+        "difference": -0.18010937778549566
+      },
+      {
+        "patient": "MU_PatientID_0265",
+        "difference": -0.1869587064113884
+      },
+      {
+        "patient": "MU_PatientID_0274",
+        "difference": -0.24004248356465768
+      },
+      {
+        "patient": "UCSF_100038",
+        "difference": -0.265736099641623
+      },
+      {
+        "patient": "UCSF_100093",
+        "difference": -0.26431145473043716
+      },
+      {
+        "patient": "UCSF_100099",
+        "difference": -0.3828870745186928
+      },
+      {
+        "patient": "UCSF_100130",
+        "difference": -0.06857460254353487
+      },
+      {
+        "patient": "UCSF_100167",
+        "difference": -0.32334197165276146
+      },
+      {
+        "patient": "UCSF_100170",
+        "difference": -0.34177397817309646
+      },
+      {
+        "patient": "UCSF_100233",
+        "difference": -0.17108746579753498
+      }
+    ]
+  },
+  {
+    "a": "fine_lesion_mixed_0.75",
+    "b": "fine_lesion_iid_0.75",
+    "metric": "gen.vs_raw.lesion_mae",
+    "n": 12,
+    "mean": 0.026897971828778584,
+    "median": 0.02840808779001236,
+    "ci95": [
+      0.013417651038616895,
+      0.039906271484990916
+    ],
+    "positive_count": 10,
+    "negative_count": 2,
+    "patients": [
+      {
+        "patient": "MU_PatientID_0010",
+        "difference": 0.018882885575294495
+      },
+      {
+        "patient": "MU_PatientID_0014",
+        "difference": 0.020378127694129944
+      },
+      {
+        "patient": "MU_PatientID_0094",
+        "difference": 0.003139987587928772
+      },
+      {
+        "patient": "MU_PatientID_0265",
+        "difference": 0.019049659371376038
+      },
+      {
+        "patient": "MU_PatientID_0274",
+        "difference": -0.017396092414855957
+      },
+      {
+        "patient": "UCSF_100038",
+        "difference": -0.003712266683578491
+      },
+      {
+        "patient": "UCSF_100093",
+        "difference": 0.0377732515335083
+      },
+      {
+        "patient": "UCSF_100099",
+        "difference": 0.0398695170879364
+      },
+      {
+        "patient": "UCSF_100130",
+        "difference": 0.036438047885894775
+      },
+      {
+        "patient": "UCSF_100167",
+        "difference": 0.05507160723209381
+      },
+      {
+        "patient": "UCSF_100170",
+        "difference": 0.06608714163303375
+      },
+      {
+        "patient": "UCSF_100233",
+        "difference": 0.04719379544258118
+      }
+    ]
+  },
+  {
+    "a": "fine_lesion_mixed_0.75",
+    "b": "fine_lesion_iid_0.75",
+    "metric": "gen.vs_raw.boundary_mae",
+    "n": 12,
+    "mean": 0.026811207955082256,
+    "median": 0.024178527295589447,
+    "ci95": [
+      0.011354968324303626,
+      0.043232559645548445
+    ],
+    "positive_count": 10,
+    "negative_count": 2,
+    "patients": [
+      {
+        "patient": "MU_PatientID_0010",
+        "difference": 0.046709030866622925
+      },
+      {
+        "patient": "MU_PatientID_0014",
+        "difference": 0.06284862756729126
+      },
+      {
+        "patient": "MU_PatientID_0094",
+        "difference": 0.010301358997821808
+      },
+      {
+        "patient": "MU_PatientID_0265",
+        "difference": 0.024032488465309143
+      },
+      {
+        "patient": "MU_PatientID_0274",
+        "difference": -0.00045248866081237793
+      },
+      {
+        "patient": "UCSF_100038",
+        "difference": 0.02197052538394928
+      },
+      {
+        "patient": "UCSF_100093",
+        "difference": 0.084355428814888
+      },
+      {
+        "patient": "UCSF_100099",
+        "difference": -0.028677061200141907
+      },
+      {
+        "patient": "UCSF_100130",
+        "difference": 0.02432456612586975
+      },
+      {
+        "patient": "UCSF_100167",
+        "difference": 0.03552611172199249
+      },
+      {
+        "patient": "UCSF_100170",
+        "difference": 0.029641464352607727
+      },
+      {
+        "patient": "UCSF_100233",
+        "difference": 0.01115444302558899
+      }
+    ]
+  },
+  {
+    "a": "fine_lesion_mixed_0.75",
+    "b": "fine_lesion_iid_0.75",
+    "metric": "gen.regions.boundary.gradient_magnitude_mae",
+    "n": 12,
+    "mean": 0.010734210722148418,
+    "median": 0.012605469673871994,
+    "ci95": [
+      0.006564291822724044,
+      0.015132289682514963
+    ],
+    "positive_count": 11,
+    "negative_count": 1,
+    "patients": [
+      {
+        "patient": "MU_PatientID_0010",
+        "difference": 0.0029629692435264587
+      },
+      {
+        "patient": "MU_PatientID_0014",
+        "difference": 0.0033902525901794434
+      },
+      {
+        "patient": "MU_PatientID_0094",
+        "difference": 0.0038910917937755585
+      },
+      {
+        "patient": "MU_PatientID_0265",
+        "difference": -0.0014507099986076355
+      },
+      {
+        "patient": "MU_PatientID_0274",
+        "difference": 0.01261059194803238
+      },
+      {
+        "patient": "UCSF_100038",
+        "difference": 0.016156919300556183
+      },
+      {
+        "patient": "UCSF_100093",
+        "difference": 0.006910115480422974
+      },
+      {
+        "patient": "UCSF_100099",
+        "difference": 0.02575799822807312
+      },
+      {
+        "patient": "UCSF_100130",
+        "difference": 0.012600347399711609
+      },
+      {
+        "patient": "UCSF_100167",
+        "difference": 0.017866529524326324
+      },
+      {
+        "patient": "UCSF_100170",
+        "difference": 0.013441815972328186
+      },
+      {
+        "patient": "UCSF_100233",
+        "difference": 0.014672607183456421
+      }
+    ]
+  },
+  {
+    "a": "fine_lesion_shrink_0.75",
+    "b": "fine_lesion_mixed_0.75",
+    "metric": "seg.positive_dice",
+    "n": 12,
+    "mean": -0.09481395617238149,
+    "median": -0.09051504471386683,
+    "ci95": [
+      -0.1351855271918836,
+      -0.05173233167471293
+    ],
+    "positive_count": 0,
+    "negative_count": 12,
+    "patients": [
+      {
+        "patient": "MU_PatientID_0010",
+        "difference": -0.1132192391800218
+      },
+      {
+        "patient": "MU_PatientID_0014",
+        "difference": -0.004781010340351333
+      },
+      {
+        "patient": "MU_PatientID_0094",
+        "difference": -0.007734706872119079
+      },
+      {
+        "patient": "MU_PatientID_0265",
+        "difference": -0.20071111391264296
+      },
+      {
+        "patient": "MU_PatientID_0274",
+        "difference": -0.059989428647413384
+      },
+      {
+        "patient": "UCSF_100038",
+        "difference": -0.1316846519359726
+      },
+      {
+        "patient": "UCSF_100093",
+        "difference": -0.10203188159792964
+      },
+      {
+        "patient": "UCSF_100099",
+        "difference": -0.010400797943743045
+      },
+      {
+        "patient": "UCSF_100130",
+        "difference": -0.19020321442707333
+      },
+      {
+        "patient": "UCSF_100167",
+        "difference": -0.07899820782980402
+      },
+      {
+        "patient": "UCSF_100170",
+        "difference": -0.01412128253902395
+      },
+      {
+        "patient": "UCSF_100233",
+        "difference": -0.2238919388424827
+      }
+    ]
+  },
+  {
+    "a": "fine_lesion_shrink_0.75",
+    "b": "fine_lesion_mixed_0.75",
+    "metric": "gen.vs_raw.lesion_mae",
+    "n": 12,
+    "mean": 0.014860145126779875,
+    "median": 0.009359609335660934,
+    "ci95": [
+      0.007274768113469084,
+      0.022714289448534437
+    ],
+    "positive_count": 11,
+    "negative_count": 1,
+    "patients": [
+      {
+        "patient": "MU_PatientID_0010",
+        "difference": 0.010759666562080383
+      },
+      {
+        "patient": "MU_PatientID_0014",
+        "difference": 0.0005105137825012207
+      },
+      {
+        "patient": "MU_PatientID_0094",
+        "difference": 0.007959552109241486
+      },
+      {
+        "patient": "MU_PatientID_0265",
+        "difference": 0.007803797721862793
+      },
+      {
+        "patient": "MU_PatientID_0274",
+        "difference": -0.0011450797319412231
+      },
+      {
+        "patient": "UCSF_100038",
+        "difference": 0.003025233745574951
+      },
+      {
+        "patient": "UCSF_100093",
+        "difference": 0.02186371386051178
+      },
+      {
+        "patient": "UCSF_100099",
+        "difference": 0.03142356872558594
+      },
+      {
+        "patient": "UCSF_100130",
+        "difference": 0.00026914477348327637
+      },
+      {
+        "patient": "UCSF_100167",
+        "difference": 0.033233776688575745
+      },
+      {
+        "patient": "UCSF_100170",
+        "difference": 0.02327616512775421
+      },
+      {
+        "patient": "UCSF_100233",
+        "difference": 0.03934168815612793
+      }
+    ]
+  },
+  {
+    "a": "fine_lesion_shrink_0.75",
+    "b": "fine_lesion_mixed_0.75",
+    "metric": "gen.vs_raw.boundary_mae",
+    "n": 12,
+    "mean": 0.021893951420982678,
+    "median": 0.022695884108543396,
+    "ci95": [
+      0.013712892091522615,
+      0.03090560127360125
+    ],
+    "positive_count": 11,
+    "negative_count": 1,
+    "patients": [
+      {
+        "patient": "MU_PatientID_0010",
+        "difference": 0.027439385652542114
+      },
+      {
+        "patient": "MU_PatientID_0014",
+        "difference": 0.02777332067489624
+      },
+      {
+        "patient": "MU_PatientID_0094",
+        "difference": 0.029024548828601837
+      },
+      {
+        "patient": "MU_PatientID_0265",
+        "difference": 0.005838111042976379
+      },
+      {
+        "patient": "MU_PatientID_0274",
+        "difference": 0.010504379868507385
+      },
+      {
+        "patient": "UCSF_100038",
+        "difference": 0.03387291729450226
+      },
+      {
+        "patient": "UCSF_100093",
+        "difference": 0.056224167346954346
+      },
+      {
+        "patient": "UCSF_100099",
+        "difference": 0.017952382564544678
+      },
+      {
+        "patient": "UCSF_100130",
+        "difference": -0.004533365368843079
+      },
+      {
+        "patient": "UCSF_100167",
+        "difference": 0.02920106053352356
+      },
+      {
+        "patient": "UCSF_100170",
+        "difference": 0.014572054147720337
+      },
+      {
+        "patient": "UCSF_100233",
+        "difference": 0.014858454465866089
+      }
+    ]
+  },
+  {
+    "a": "fine_lesion_shrink_0.75",
+    "b": "fine_lesion_mixed_0.75",
+    "metric": "gen.regions.boundary.gradient_magnitude_mae",
+    "n": 12,
+    "mean": 0.013415799786647161,
+    "median": 0.013145040720701218,
+    "ci95": [
+      0.0102017043158412,
+      0.01653879920486361
+    ],
+    "positive_count": 12,
+    "negative_count": 0,
+    "patients": [
+      {
+        "patient": "MU_PatientID_0010",
+        "difference": 0.005068935453891754
+      },
+      {
+        "patient": "MU_PatientID_0014",
+        "difference": 0.009482141584157944
+      },
+      {
+        "patient": "MU_PatientID_0094",
+        "difference": 0.01413632556796074
+      },
+      {
+        "patient": "MU_PatientID_0265",
+        "difference": 0.004702463746070862
+      },
+      {
+        "patient": "MU_PatientID_0274",
+        "difference": 0.01403830200433731
+      },
+      {
+        "patient": "UCSF_100038",
+        "difference": 0.021513916552066803
+      },
+      {
+        "patient": "UCSF_100093",
+        "difference": 0.010126665234565735
+      },
+      {
+        "patient": "UCSF_100099",
+        "difference": 0.02172251045703888
+      },
+      {
+        "patient": "UCSF_100130",
+        "difference": 0.012251779437065125
+      },
+      {
+        "patient": "UCSF_100167",
+        "difference": 0.0162956640124321
+      },
+      {
+        "patient": "UCSF_100170",
+        "difference": 0.01128242164850235
+      },
+      {
+        "patient": "UCSF_100233",
+        "difference": 0.02036847174167633
+      }
+    ]
+  },
+  {
+    "a": "coarse_lesion_mean_transfer_0.25",
+    "b": "coarse_lesion_mean_random_sign_0.25",
+    "metric": "seg.positive_dice",
+    "n": 12,
+    "mean": -0.00987601834196658,
+    "median": -0.00896637837138059,
+    "ci95": [
+      -0.015578659240810509,
+      -0.004585217189203436
+    ],
+    "positive_count": 3,
+    "negative_count": 9,
+    "patients": [
+      {
+        "patient": "MU_PatientID_0010",
+        "difference": -0.005911201700165347
+      },
+      {
+        "patient": "MU_PatientID_0014",
+        "difference": 0.0009404758823760018
+      },
+      {
+        "patient": "MU_PatientID_0094",
+        "difference": -0.019810278060196695
+      },
+      {
+        "patient": "MU_PatientID_0265",
+        "difference": -0.01958544855032851
+      },
+      {
+        "patient": "MU_PatientID_0274",
+        "difference": -0.01654143826037624
+      },
+      {
+        "patient": "UCSF_100038",
+        "difference": -0.009333698759848796
+      },
+      {
+        "patient": "UCSF_100093",
+        "difference": -0.009770399669728758
+      },
+      {
+        "patient": "UCSF_100099",
+        "difference": -0.033109922273511616
+      },
+      {
+        "patient": "UCSF_100130",
+        "difference": -0.008599057982912384
+      },
+      {
+        "patient": "UCSF_100167",
+        "difference": 0.002289119786525018
+      },
+      {
+        "patient": "UCSF_100170",
+        "difference": -0.0013377028037278027
+      },
+      {
+        "patient": "UCSF_100233",
+        "difference": 0.0022573322882961655
+      }
+    ]
+  },
+  {
+    "a": "coarse_lesion_mean_transfer_0.25",
+    "b": "coarse_lesion_mean_random_sign_0.25",
+    "metric": "gen.vs_raw.lesion_mae",
+    "n": 12,
+    "mean": -0.002721779669324557,
+    "median": -0.003189675509929657,
+    "ci95": [
+      -0.004523152702798446,
+      -0.0007862674072384841
+    ],
+    "positive_count": 3,
+    "negative_count": 9,
+    "patients": [
+      {
+        "patient": "MU_PatientID_0010",
+        "difference": -0.0027527958154678345
+      },
+      {
+        "patient": "MU_PatientID_0014",
+        "difference": -0.006911128759384155
+      },
+      {
+        "patient": "MU_PatientID_0094",
+        "difference": -0.007269509136676788
+      },
+      {
+        "patient": "MU_PatientID_0265",
+        "difference": -0.006233394145965576
+      },
+      {
+        "patient": "MU_PatientID_0274",
+        "difference": 0.001093357801437378
+      },
+      {
+        "patient": "UCSF_100038",
+        "difference": -0.0063078999519348145
+      },
+      {
+        "patient": "UCSF_100093",
+        "difference": 0.002878159284591675
+      },
+      {
+        "patient": "UCSF_100099",
+        "difference": 0.002823472023010254
+      },
+      {
+        "patient": "UCSF_100130",
+        "difference": -0.0010969042778015137
+      },
+      {
+        "patient": "UCSF_100167",
+        "difference": -0.0011855065822601318
+      },
+      {
+        "patient": "UCSF_100170",
+        "difference": -0.004072651267051697
+      },
+      {
+        "patient": "UCSF_100233",
+        "difference": -0.0036265552043914795
+      }
+    ]
+  },
+  {
+    "a": "coarse_lesion_mean_transfer_0.25",
+    "b": "coarse_lesion_mean_random_sign_0.25",
+    "metric": "gen.vs_raw.boundary_mae",
+    "n": 12,
+    "mean": -0.0016258880496025085,
+    "median": -0.0006460733711719513,
+    "ci95": [
+      -0.003550827875733376,
+      0.00024003687625129855
+    ],
+    "positive_count": 4,
+    "negative_count": 8,
+    "patients": [
+      {
+        "patient": "MU_PatientID_0010",
+        "difference": -0.005469530820846558
+      },
+      {
+        "patient": "MU_PatientID_0014",
+        "difference": -0.00017659366130828857
+      },
+      {
+        "patient": "MU_PatientID_0094",
+        "difference": -0.006630629301071167
+      },
+      {
+        "patient": "MU_PatientID_0265",
+        "difference": -0.006325036287307739
+      },
+      {
+        "patient": "MU_PatientID_0274",
+        "difference": -0.0005654916167259216
+      },
+      {
+        "patient": "UCSF_100038",
+        "difference": -0.005453631281852722
+      },
+      {
+        "patient": "UCSF_100093",
+        "difference": 0.004962489008903503
+      },
+      {
+        "patient": "UCSF_100099",
+        "difference": 0.0019834935665130615
+      },
+      {
+        "patient": "UCSF_100130",
+        "difference": -0.000726655125617981
+      },
+      {
+        "patient": "UCSF_100167",
+        "difference": 5.899369716644287e-05
+      },
+      {
+        "patient": "UCSF_100170",
+        "difference": 0.0006311461329460144
+      },
+      {
+        "patient": "UCSF_100233",
+        "difference": -0.0017992109060287476
+      }
+    ]
+  },
+  {
+    "a": "coarse_lesion_mean_transfer_0.25",
+    "b": "coarse_lesion_mean_random_sign_0.25",
+    "metric": "gen.regions.boundary.gradient_magnitude_mae",
+    "n": 12,
+    "mean": 0.0002667158842086792,
+    "median": 0.0003642253577709198,
+    "ci95": [
+      -0.0002900637608642379,
+      0.0007563760892177618
+    ],
+    "positive_count": 9,
+    "negative_count": 3,
+    "patients": [
+      {
+        "patient": "MU_PatientID_0010",
+        "difference": 0.0005762018263339996
+      },
+      {
+        "patient": "MU_PatientID_0014",
+        "difference": 0.001477666199207306
+      },
+      {
+        "patient": "MU_PatientID_0094",
+        "difference": 0.0015305839478969574
+      },
+      {
+        "patient": "MU_PatientID_0265",
+        "difference": 0.0004849955439567566
+      },
+      {
+        "patient": "MU_PatientID_0274",
+        "difference": 0.000243455171585083
+      },
+      {
+        "patient": "UCSF_100038",
+        "difference": 0.0008929222822189331
+      },
+      {
+        "patient": "UCSF_100093",
+        "difference": 0.0007010996341705322
+      },
+      {
+        "patient": "UCSF_100099",
+        "difference": 0.00015847384929656982
+      },
+      {
+        "patient": "UCSF_100130",
+        "difference": -0.00016485154628753662
+      },
+      {
+        "patient": "UCSF_100167",
+        "difference": 0.00016890466213226318
+      },
+      {
+        "patient": "UCSF_100170",
+        "difference": -0.002009548246860504
+      },
+      {
+        "patient": "UCSF_100233",
+        "difference": -0.0008593127131462097
+      }
+    ]
+  }
+]
